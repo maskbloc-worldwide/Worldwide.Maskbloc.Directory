@@ -1609,6 +1609,19 @@
       ],
       "lat": 37.336153,
       "lng": -121.881464
-    } 
+    },
+    {
+      "name": "Mask Bloc Budapest",
+      "region": "Europe",
+      "location": "Budapest (Hungary)",
+      "description": "Free FF2s for children and adults, rental of airpurifiers, free or at cost pluslife testing.",
+      "status": "active",
+      "type": "mask-bloc",
+      "links": [
+        { "label": "Instagram", "url": "https://www.instagram.com/bp_maskbloc/" }
+      ],
+      "lat": 47.50140282968934,
+      "lng": 19.056183809023786
+    }
   ]
 }
