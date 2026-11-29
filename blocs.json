@@ -1622,6 +1622,33 @@
       ],
       "lat": 47.50140282968934,
       "lng": 19.056183809023786
+    },
+    {
+      "name": "COVID Safe Oberlin",
+      "region": "USA - Midwest",
+      "location": "Oberlin, OH (Ohio)",
+      "description": "Free N95s, KN95s and rapid COVID tests in the town of Oberlin. Reach us via our request form or covidsafeoberlin@gmail.com.",
+      "status": "active",
+      "type": "student-led",
+      "links": [
+        { "label": "Instagram", "url": "https://www.instagram.com/covidsafeoberlin/" },
+        { "label": "Request Form", "url": "https://docs.google.com/forms/d/e/1FAIpQLSdMNcBgwFQpvBuAS5XFxZsfQ7DihGh1ikkfz8i1ZQWi5UlncQ/viewform/" }
+      ],
+      "lat": 41.2958,
+      "lng": -82.2177
+    },
+    {
+      "name": "ALGE e.V.",
+      "region": "Europe",
+      "location": "Hamburg, DE (Northern Germany)",
+      "description": "ALGE e.V. is a charity that offers infection-safe activities and advocates for protection from infection across Germany. We offer both virtual meetings and physical meetings with different forms of protection (masking, Pluslife tests, air filters).",
+      "status": "active",
+      "type": "charity",
+      "links": [
+        { "label": "Instagram", "url": "https://instagram.com/alge.ev/" }        
+      ],
+      "lat": 53.567795,
+      "lng": 10.021609
     }
   ]
 }
