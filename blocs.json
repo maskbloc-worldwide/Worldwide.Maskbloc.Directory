@@ -1651,6 +1651,45 @@
       ],
       "lat": 53.567795,
       "lng": 10.021609
+    },
+    {
+      "name": "Mask Bloc Göttingen",
+      "region": "Europe",
+      "location": "Göttingen/Lower Saxony, DE (Northern Germany)",
+      "description": "Distributing FFP2 masks for events and people. Community care and clean air in Göttingen.",
+      "status": "active",
+      "type": "mask-bloc",
+      "links": [
+        { "label": "Instagram", "url": "https://instagram.com/maskblogoe" }        
+      ],
+      "lat": 51.53443,
+      "lng": 9.93228
+    },
+    {
+      "name": "Covid Safe Cologne",
+      "region": "Europe",
+      "location": "Cologne/North Rhine-Westphalia, DE (Germany)",
+      "description": "We are a local group that organises events for Covid-conscious people around Cologne.",
+      "status": "active",
+      "type": "care-collective",
+      "links": [
+        { "label": "Instagram", "url": "https://instagram.com/covidsafecologne" }        
+      ],
+      "lat": 50.93333,
+      "lng": 6.95
+    },
+    {
+      "name": "Covid Safer Weimar",
+      "region": "Europe",
+      "location": "Weimar/Thuringia, DE (Germany)",
+      "description": "Events with low infection risk, community building, and pandemic education as anti-fascist practise.",
+      "status": "active",
+      "type": "care-collective",
+      "links": [
+        { "label": "Instagram", "url": "https://instagram.com/covidsafer.weimar" }        
+      ],
+      "lat": 50.9803,
+      "lng": 11.32903
     }
   ]
 }
