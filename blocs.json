@@ -201,7 +201,7 @@
       "links": [
         { "label": "Website", "url": "https://lnk.bio/AotearoaMaskBloc/" },
         { "label": "Instagram", "url": "https://www.instagram.com/aotearoamaskbloc/" },
-        { "label": "facebook", "url": "https://www.facebook.com/aotearoamaskbloc//" }
+        { "label": "facebook", "url": "https://www.facebook.com/aotearoamaskbloc/" }
       ],
       "lat": -41.31341,
       "lng": 174.78057
@@ -216,7 +216,7 @@
       "links": [
         { "label": "Website", "url": "https://lnk.bio/AotearoaMaskBloc/" },
         { "label": "Instagram", "url": "https://www.instagram.com/aotearoamaskbloc/" },
-        { "label": "facebook", "url": "https://www.facebook.com/aotearoamaskbloc//" }
+        { "label": "facebook", "url": "https://www.facebook.com/aotearoamaskbloc/" }
       ],
       "lat": -36.863653,
       "lng": 174.602175
@@ -231,7 +231,7 @@
       "links": [
         { "label": "Website", "url": "https://lnk.bio/AotearoaMaskBloc/" },
         { "label": "Instagram", "url": "https://www.instagram.com/aotearoamaskbloc/" },
-        { "label": "facebook", "url": "https://www.facebook.com/aotearoamaskbloc//" }
+        { "label": "facebook", "url": "https://www.facebook.com/aotearoamaskbloc/" }
       ],
       "lat": -36.894223,
       "lng": 174.695460
@@ -1055,7 +1055,7 @@
       "links": [
         { "label": "Website", "url": "https://lnk.bio/AotearoaMaskBloc/" },
         { "label": "Instagram", "url": "https://www.instagram.com/aotearoamaskbloc/" },
-        { "label": "facebook", "url": "https://www.facebook.com/aotearoamaskbloc//" }       
+        { "label": "facebook", "url": "https://www.facebook.com/aotearoamaskbloc/" }       
       ],
       "lat": -45.8727243,
       "lng": 170.5031790
@@ -1690,6 +1690,79 @@
       ],
       "lat": 50.9803,
       "lng": 11.32903
+    },
+    {
+      "name": "Anarchists Against Eugenics",
+      "region": "Europe",
+      "location": "Würzburg/Bavaria, DE (Southern Germany)",
+      "description": "Events with low infection risk, community building, and pandemic education as anti-fascist practiAdvocating against Covid denialism and ableism.",
+      "status": "active",
+      "type": "advocacy",
+      "links": [
+        { "label": "Instagram", "url": "https://instagram.com/aae.germany" }        
+      ],
+      "lat": 49.79391,
+      "lng": 9.95121
+    },
+    {
+      "name": "Clean Air Lake Tahoe",
+      "region": "USA - West",
+      "location": "South Lake Tahoe, CA/NV (California / Nevada)",
+      "description": "Clean Air Lake Tahoe is a grassroots initiative offering free KN95 masks, COVID rapid tests. We're also building a free Community Clean Air Lending Library for CO₂ monitors and portable HEPA air purifiers. Visit CleanAirLakeTahoe.org or connect with us on Instagram @clean.air.lake.tahoe to request resources, donate supplies, or get involved.",
+      "status": "active",
+      "type": "clean-air",
+      "links": [
+        { "label": "Instagram", "url": "https://www.instagram.com/clean.air.lake.tahoe/" },
+        { "label": "Campsite", "url": "https://campsite.bio/clean.air.lake.tahoe/" },        
+        { "label": "Website", "url": "https://cleanairlaketahoe.org/" }        
+      ],
+      "lat": 38.94523288193247,
+      "lng": -119.97457036946373
+    },
+    {
+      "name": "Aotearoa Mask Bloc Tūātapere",
+      "region": "Oceania",
+      "location": "Tūātapere, NZ (New Zealand)",
+      "description": "Located at Central and Western Murihiku Southland Archive, Tūātapere. Free N95s and other respirators, informative zines.",
+      "status": "active",
+      "type": "mask-bloc",
+      "links": [
+        { "label": "Website", "url": "https://lnk.bio/AotearoaMaskBloc/" },
+        { "label": "Facebook", "url": "https://www.facebook.com/AotearoaMaskBloc/" },        
+        { "label": "Instagram", "url": "https://instagram.com/AotearoaMaskBloc/" }        
+      ],
+      "lat": -46.13739013671875,
+      "lng": 167.689453125
+    },
+    {
+      "name": "Aotearoa Covid Action",
+      "region": "Oceania",
+      "location": "Countrywide, NZ (New Zealand)",
+      "description": "Clean air advocacy. We are a grassroots advocacy group that has risen up in the wake of Aotearoa New Zealand no longer having a credible plan to control the spread of Covid in our schools, workplaces, and wider communities. Our purpose is to rebuild the unity and political will our country demonstrated at the beginning of the Covid pandemic. Our objectives are to reinstate public health measures and collective actions to protect everyone through this pandemic and others we may face in the future.",
+      "status": "active",
+      "type": "advocacy",
+      "links": [
+        { "label": "Website", "url": "https://covidaction.nz/" },
+        { "label": "Facebook", "url": "https://www.facebook.com/aotearoacovidaction/" },        
+        { "label": "Instagram", "url": "https://www.instagram.com/aotearoacovidaction/" }        
+      ],
+      "lat": -36.8942393,
+      "lng": 174.6953127
+    },
+    {
+      "name": "Aotearoa Mask Bloc Hamilton/Kirikiriroa",
+      "region": "Oceania",
+      "location": "Hamilton, NZ (New Zealand)",
+      "description": "Located at Western Community Centre. Free N95s and other respirators, informative zines.",
+      "status": "active",
+      "type": "mask-bloc",
+      "links": [
+        { "label": "Website", "url": "https://lnk.bio/AotearoaMaskBloc/" },
+        { "label": "Facebook", "url": "https://www.facebook.com/AotearoaMaskBloc/" },        
+        { "label": "Instagram", "url": "https://instagram.com/AotearoaMaskBloc/" }        
+      ],
+      "lat": -37.7823545,
+      "lng": 175.2385742
     }
   ]
 }
