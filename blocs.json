@@ -1064,11 +1064,13 @@
       "name": "Chicago West Suburban Mask Bloc",
       "region": "USA - Midwest",
       "location": "Wheaton, IL (Ilinois)",
-      "description": "Free masks of all types, specializing in Zimis and children’s masks. Free rapid tests when available. Free loans of smaller air purifiers and Far UV light. Limited Metrix and PlusLife resources at reduced cost Limited COVID Cautious events Portacount Testing by appointment for individuals and groups.",
+      "description": "Free masks of all types, specializing in Zimis and children’s masks. Free rapid tests when available. Free loans of smaller air purifiers and Far UV light. Limited Metrix and PlusLife resources at reduced cost Limited COVID Cautious events Portacount Testing by appointment for individuals and groups. PlusLife and Metrix tests are AT COST (not reduced price) unless other arrangements are made",
       "status": "active",
       "type": "mask-bloc",
       "links": [
-        { "label": "facebook", "url": "https://www.facebook.com/share/1PTsAEfsPQ/" }   
+        { "label": "facebook", "url": "https://www.facebook.com/share/1PTsAEfsPQ/" },
+        { "label": "instagram", "url": "https://www.instsagram.com/cwsmaskbloc" }   
+        
       ],
       "lat": 41.8795,
       "lng": -88.1054
